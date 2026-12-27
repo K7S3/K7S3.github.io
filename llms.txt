@@ -1,0 +1,27 @@
+# Keshavan Seshadri
+
+> Software Engineer, Machine Learning at Meta in New York, working on product-centric ads ranking. AI researcher, engineer, and entrepreneur.
+
+## Current role
+- Meta, New York: product-centric ads ranking, ML systems at large scale.
+
+## Previous work
+- Prudential Financial: Senior ML Engineer. Real-time Table Augmented Generation (AWS, DuckDB, FastAPI, GPT-4) powering a chatbot for thousands of users in the US and Japan.
+- Synergii: technical founder. AI grant discovery and application platform (RAG, GPT-4, BERT, React, Flask, AWS), Cornell Johnson Summer Startup Accelerator 2024, 1000+ grant requests in two weeks.
+- BrowserStack: software engineer, Playwright/Puppeteer/Cypress frameworks on Automate.
+- IIIT Hyderabad (CCNSB): graduate researcher, GPCR activation and computer-aided drug design, molecular dynamics in AMBER plus machine learning.
+- Couture.AI, Mitacs Globalink at Queen's University, Google Summer of Code (3Dmol.js), Virtual Labs.
+
+## Publications
+- Molecular Dynamics and Machine Learning Study of Adrenaline Dynamics in the Binding Pocket of GPCR. Journal of Chemical Information and Modeling, 2023. DOI: 10.1021/acs.jcim.3c00401
+- The 3Dmol.js learning environment. Journal of Chemical Education, 2020. DOI: 10.1021/acs.jchemed.0c00579
+
+## Education
+- Cornell Tech, Cornell University: M.Eng in Computer Science.
+- IIIT Hyderabad: B.Tech Computer Science, MS by Research in Computational Natural Sciences.
+
+## Links
+- Site: https://k7s3.github.io/
+- GitHub: https://github.com/K7S3
+- LinkedIn: https://www.linkedin.com/in/keshavan-seshadri
+- Email: keshavanseshadri@gmail.com
